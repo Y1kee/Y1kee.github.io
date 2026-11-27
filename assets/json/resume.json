@@ -41,6 +41,13 @@
   ],
   "publications": [
     {
+      "name": "DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning",
+      "publisher": "arXiv",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2611.14918",
+      "summary": "Preprint."
+    },
+    {
       "name": "Curvature-Constrained Vector Field for Motion Planning of Nonholonomic Robots",
       "publisher": "IEEE Transactions on Robotics",
       "releaseDate": "2025",
